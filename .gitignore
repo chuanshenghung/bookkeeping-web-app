@@ -25,3 +25,4 @@ mongodb-binaries/
 check_db.js
 check_bcrypt.js
 test_out.txt
+.env.example
